@@ -23,7 +23,7 @@ The solution architecture is shown below.
 ### Step 1 - Download connectors
 Download, unzip and save under connect-plugins/
 
-- https://www.confluent.io/hub/confluentinc/kafka-connect-jdbc
+- https://www.confluent.io/hub/confluentinc/kafka-connect-jdbc (version 10.7.4)
 - https://www.confluent.io/hub/confluentinc/kafka-connect-elasticsearch
 
 Save under `connect-plugins/kafka-connect-jdbc-10.7.4/jars`
