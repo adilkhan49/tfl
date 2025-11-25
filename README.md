@@ -23,10 +23,10 @@ The solution architecture is shown below.
 ### Step 1 - Download connectors
 Download, unzip and save under connect-plugins/
 
-- https://www.confluent.io/hub/confluentinc/kafka-connect-jdbc
+- https://www.confluent.io/hub/confluentinc/kafka-connect-jdbc (version 10.7.4)
 - https://www.confluent.io/hub/confluentinc/kafka-connect-elasticsearch
 
-Save under `connect-plugins/kafka-connect-jdbc-10.7.4/jars`
+Save under `connect-plugins/*kafka-connect-jdbc-10.7.4/lib`
 - https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/8.3.0/mysql-connector-j-8.3.0.jar
 
 ### Step 2 - Start containers
